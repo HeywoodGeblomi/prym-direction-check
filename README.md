@@ -1,5 +1,7 @@
 # prym-direction-check
 
+> **Folded and archived.** This repository has been folded into [HeywoodGeblomi/teichmuller-computational-notes](https://github.com/HeywoodGeblomi/teichmuller-computational-notes), which is now the front door for this work. This repository is archived (read-only) and kept as the record; nothing in it was deleted or changed apart from this note.
+
 Author: Heywood Geblomi. Public snapshot built 24 November 2026.
 
 ## What this is
